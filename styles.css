@@ -1,0 +1,40 @@
+.catalog-item {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 15px;
+    padding: 10px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.catalog-item img {
+    max-width: 100%;
+    border-radius: 5px;
+}
+
+.catalog-item h3 {
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.catalog-item p {
+    font-size: 1rem;
+    color: #666;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    background-color: #ff5722;
+    padding: 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+.navbar a:hover {
+    background-color: #e64a19;
+    border-radius: 5px;
+}
